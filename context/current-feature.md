@@ -1,16 +1,16 @@
 # Current Feature
 
+Fix Security Vulnerabilities
+
 ## Goals
 
-<!-- Bullet points of what success looks like -->
+- Fix npm audit advisories without forced major version bumps
 
 ## Notes
 
-<!-- Additional context, constraints, or details from spec -->
-
 ## Status
 
-Not Started
+In Progress
 
 ## History
 
